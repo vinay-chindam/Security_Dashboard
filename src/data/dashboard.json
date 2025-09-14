@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "w-c-1",
+          "name": "CSPM Summary",
+          "text": "Overview of posture checks"
+        },
+        {
+          "id": "w-c-2",
+          "name": "Account Health",
+          "text": "Health across cloud accounts"
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "w-w-1",
+          "name": "Top Workloads",
+          "text": "Workloads with most alerts"
+        },
+        {
+          "id": "w-w-2",
+          "name": "Runtime Protection",
+          "text": "Status of runtime agents"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "w-r-1",
+          "name": "Image Inventory",
+          "text": "Recent scanned images"
+        },
+        {
+          "id": "w-r-2",
+          "name": "Vulnerability Summary",
+          "text": "Counts by severity"
+        }
+      ]
+    }
+  ]
+}
